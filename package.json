@@ -1,0 +1,12 @@
+{
+  "name": "04-hw-titanic",
+  "version": "1.0.0",
+  "description": "Titanic stats",
+  "scripts": {
+    "start": "node ./titanik_stats.js"
+  },
+  "keywords": [],
+  "author": "Oleksandr",
+  "license": "ISC",
+  "type": "module"
+}
